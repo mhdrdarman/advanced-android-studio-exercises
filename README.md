@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-orange)
 ![XML](https://img.shields.io/badge/UI-XML-blue)
 ![Android](https://img.shields.io/badge/Platform-Android-3DDC84)
-![Exercises](https://img.shields.io/badge/Exercises-2-blue)
+![Exercises](https://img.shields.io/badge/Exercises-3-blue)
 
 A collection of practical Android development exercises using Java and XML, based on *Advanced Android Studio 2023 with Java* by Dr. Ahmad Rahimi.
 
@@ -23,6 +23,7 @@ A collection of practical Android development exercises using Java and XML, base
 | --- | --- | --- | --- | --- |
 | 01 | My First Calculator | 114–119 | EditText, Button, TextView, click listeners, integer arithmetic | [Exercise 01](exercises/01-simple-calculator/) |
 | 02 | RGB Color Picker with SeekBar | 158–162 | SeekBar, TextView, OnSeekBarChangeListener, Color.rgb | [Exercise 02](exercises/02-rgb-color-picker/) |
+| 03 | Simple Web Browser | 209–212 | WebView, WebSettings, key listeners, Internet permission | [Exercise 03](exercises/03-simple-web-browser/) |
 
 Page numbers in this index refer to the printed book. Exercise-specific documentation also records the corresponding PDF pages.
 
@@ -35,9 +36,14 @@ advanced-android-studio-exercises/
 │   │   ├── MainActivity.java
 │   │   ├── activity_main.xml
 │   │   └── README.md
-│   └── 02-rgb-color-picker/
+│   ├── 02-rgb-color-picker/
+│   │   ├── MainActivity.java
+│   │   ├── activity_main.xml
+│   │   └── README.md
+│   └── 03-simple-web-browser/
 │       ├── MainActivity.java
 │       ├── activity_main.xml
+│       ├── AndroidManifest.xml
 │       └── README.md
 ├── .gitignore
 ├── NOTICE.md
