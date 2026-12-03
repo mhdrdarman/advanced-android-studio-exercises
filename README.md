@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-orange)
 ![XML](https://img.shields.io/badge/UI-XML-blue)
 ![Android](https://img.shields.io/badge/Platform-Android-3DDC84)
-![Exercises](https://img.shields.io/badge/Exercises-1-blue)
+![Exercises](https://img.shields.io/badge/Exercises-2-blue)
 
 A collection of practical Android development exercises using Java and XML, based on *Advanced Android Studio 2023 with Java* by Dr. Ahmad Rahimi.
 
@@ -22,6 +22,7 @@ A collection of practical Android development exercises using Java and XML, base
 | No. | Exercise | Printed pages | Topics | Source |
 | --- | --- | --- | --- | --- |
 | 01 | My First Calculator | 114–119 | EditText, Button, TextView, click listeners, integer arithmetic | [Exercise 01](exercises/01-simple-calculator/) |
+| 02 | RGB Color Picker with SeekBar | 158–162 | SeekBar, TextView, OnSeekBarChangeListener, Color.rgb | [Exercise 02](exercises/02-rgb-color-picker/) |
 
 Page numbers in this index refer to the printed book. Exercise-specific documentation also records the corresponding PDF pages.
 
@@ -30,7 +31,11 @@ Page numbers in this index refer to the printed book. Exercise-specific document
 ```text
 advanced-android-studio-exercises/
 ├── exercises/
-│   └── 01-simple-calculator/
+│   ├── 01-simple-calculator/
+│   │   ├── MainActivity.java
+│   │   ├── activity_main.xml
+│   │   └── README.md
+│   └── 02-rgb-color-picker/
 │       ├── MainActivity.java
 │       ├── activity_main.xml
 │       └── README.md
