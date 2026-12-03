@@ -1,39 +1,62 @@
-# Simple Android Calculator
+# Advanced Android Studio Exercises
 
-![Java](https://img.shields.io/badge/Java-Android-orange)
+![Java](https://img.shields.io/badge/Language-Java-orange)
 ![XML](https://img.shields.io/badge/UI-XML-blue)
-![Status](https://img.shields.io/badge/Status-Source%20only-lightgrey)
+![Android](https://img.shields.io/badge/Platform-Android-3DDC84)
+![Exercises](https://img.shields.io/badge/Exercises-1-blue)
 
-A basic native Android calculator exercise using Java and XML, following the examples in *Advanced Android Studio 2023 with Java* by Dr. Ahmad Rahimi.
-
-## Features
-
-- Two integer inputs
-- Addition, subtraction, multiplication and integer division
-- Result display using TextView
-- Button click handling using Java listeners
-
-## Source files
-
-| File | Purpose |
-| --- | --- |
-| [MainActivity.java](app/src/main/java/com/example/myfirstcalculator/MainActivity.java) | Arithmetic operations and click listeners |
-| [activity_main.xml](app/src/main/res/layout/activity_main.xml) | Calculator interface |
+A collection of practical Android development exercises using Java and XML, based on *Advanced Android Studio 2023 with Java* by Dr. Ahmad Rahimi.
 
 ## Book reference
 
-- **Original title:** آموزش پیشرفته اندروید استودیو ۲۰۲۳ با زبان برنامه‌نویسی جاوا
-- **Author:** Dr. Ahmad Rahimi
-- **Printed pages:** 114–119
-- **PDF pages:** 110–115
-- **Exercise:** My First Calculator
+| | |
+| --- | --- |
+| Title | Advanced Android Studio 2023 with Java |
+| Original title | آموزش پیشرفته اندروید استودیو ۲۰۲۳ با زبان برنامه‌نویسی جاوا |
+| Author | Dr. Ahmad Rahimi |
+| Language | Persian |
+| Edition referenced | 2023 |
+
+## Exercises
+
+| No. | Exercise | Printed pages | Topics | Source |
+| --- | --- | --- | --- | --- |
+| 01 | My First Calculator | 114–119 | EditText, Button, TextView, click listeners, integer arithmetic | [Exercise 01](exercises/01-simple-calculator/) |
+
+Page numbers in this index refer to the printed book. Exercise-specific documentation also records the corresponding PDF pages.
+
+## Repository structure
+
+```text
+advanced-android-studio-exercises/
+├── exercises/
+│   └── 01-simple-calculator/
+│       ├── MainActivity.java
+│       ├── activity_main.xml
+│       └── README.md
+├── .gitignore
+├── NOTICE.md
+└── README.md
+```
+
+## Technology
+
+- Java
+- XML layouts
+- Android SDK
+- AndroidX AppCompat
+- Android Studio
 
 ## Usage
 
-This repository contains source files only, not a complete Gradle project. To experiment with the code, create a Java-based Empty Views Activity project in Android Studio and copy the source files into the corresponding locations. Match the Java package to your project's namespace.
+Each exercise has its own directory containing Java and XML source files and a short reference to the textbook.
 
-The original example uses integer arithmetic and does not handle empty inputs or division by zero. No build or runtime tests have been performed.
+To try an exercise, create a Java-based Empty Views Activity project in Android Studio, copy the Java and XML files to their corresponding source directories, and match the Java package to the project namespace.
 
-## License and attribution
+This repository contains source examples only, not complete Gradle projects. Builds and runtime tests have not been performed. Examples retain the textbook's introductory implementation style and may have limitations described in their individual README files.
 
-This exercise follows a published book. No open-source license for its source material has been verified. See [NOTICE.md](NOTICE.md) for attribution and rights information.
+## Attribution and licensing
+
+The examples are based on the referenced textbook. The original source material remains subject to its respective rights holders. No open-source license or permission for public redistribution of the textbook examples has been verified.
+
+See [NOTICE.md](NOTICE.md) for attribution and rights information. No blanket open-source license is granted for the textbook material.
