@@ -1,0 +1,114 @@
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/Relative_mole_mesh"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/land"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/ImgHole1"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:background="@drawable/hole" />
+
+    <ImageView
+        android:id="@+id/ImgHole2"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_toEndOf="@id/ImgHole1"
+        android:background="@drawable/hole" />
+
+    <ImageView
+        android:id="@+id/ImgHole3"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_toEndOf="@id/ImgHole2"
+        android:background="@drawable/hole" />
+
+    <ImageView
+        android:id="@+id/ImgHole4"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_below="@id/ImgHole1"
+        android:background="@drawable/hole" />
+
+    <ImageView
+        android:id="@+id/ImgHole5"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_below="@id/ImgHole1"
+        android:layout_toEndOf="@id/ImgHole4"
+        android:background="@drawable/hole" />
+
+    <ImageView
+        android:id="@+id/ImgHole6"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_below="@id/ImgHole1"
+        android:layout_toEndOf="@id/ImgHole5"
+        android:background="@drawable/hole" />
+
+    <ImageView
+        android:id="@+id/ImgHole7"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_below="@id/ImgHole4"
+        android:background="@drawable/hole" />
+
+    <ImageView
+        android:id="@+id/ImgHole8"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_below="@id/ImgHole4"
+        android:layout_toEndOf="@id/ImgHole7"
+        android:background="@drawable/hole" />
+
+    <ImageView
+        android:id="@+id/ImgHole9"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_below="@id/ImgHole4"
+        android:layout_toEndOf="@id/ImgHole8"
+        android:background="@drawable/hole" />
+
+    <ImageView
+        android:id="@+id/ImgMole"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:background="@drawable/mole"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <TextView
+        android:id="@+id/TvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/ImgHole7"
+        android:layout_marginTop="25dp"
+        android:gravity="center"
+        android:text="امتیاز شما :"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/TvScore"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/TvTitle"
+        android:layout_marginTop="5dp"
+        android:gravity="center"
+        android:text="0"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/BtnStart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/TvScore"
+        android:layout_marginTop="25dp"
+        android:text="Start" />
+
+</RelativeLayout>
